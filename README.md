@@ -52,3 +52,7 @@ Slot the motor mount so you can set the belt tension. A motor mount is not inclu
 - **Jacket grooves:** they are simple straight-sided teeth. If the belt rides high, reduce the tooth base width
   (`gt2_base_width` in OpenSCAD, `gt2_base_w` in SolidCraft) from 1.2 to about 0.9 mm.
 - Reset the focuser's travel limit and backlash after changing pulleys.
+
+## Licence
+
+[MIT](LICENSE)
